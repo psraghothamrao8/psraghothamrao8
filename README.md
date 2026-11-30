@@ -8,6 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Senior_AI_Engineer-Samsung_Electro--Mechanics-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="Senior AI Engineer at Samsung Electro-Mechanics">
+  <a href="https://www.linkedin.com/in/raghothamraops8"><img src="https://img.shields.io/badge/LinkedIn-raghothamraops8-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:psraghothamrao8@gmail.com"><img src="https://img.shields.io/badge/Email-psraghothamrao8%40gmail.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based_in-India-14b8a6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in India">
   <img src="https://img.shields.io/badge/Open_to-Collaboration-a855f7?style=for-the-badge" alt="Open to collaboration">
