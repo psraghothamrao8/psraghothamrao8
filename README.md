@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Raghotham Rao PS. Senior AI Engineer at Samsung Electro-Mechanics." src="assets/banner-light.svg" width="100%">
+    <img alt="Raghotham Rao PS. Senior AI Engineer at Samsung Electro-Mechanics. Deep learning for defect detection." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -16,14 +16,16 @@
 
 ## About me
 
-I'm a **Senior AI Engineer at Samsung Electro-Mechanics**. I like taking a messy, real-world problem and turning it into a working product, fast, while making sure the part that matters is *provably* right.
+I'm a **Senior AI Engineer at Samsung Electro-Mechanics** in Bengaluru, working on deep learning for manufacturing quality since 2021.
 
-- 🏗️ **Builder.** In 2026 I shipped end-to-end products for healthcare, health insurance, aviation, electronics manufacturing and consumer apps, most of them with a live demo you can try in one click.
-- ⚖️ **Rules before models.** My usual pattern: an LLM reads the messy input and writes the prose, and a deterministic, tested engine makes every decision that touches money, safety or patients.
-- 📈 **Quant on the side.** I build research, alerting and backtesting systems for Indian equities (NSE/BSE), with hard risk limits, kill-switches and the full cost model.
-- 🧠 **Learning in public.** When I learn something, I build an interactive explainer for it: calculus for deep learning, DevOps pipelines, automotive HMI testing.
+- 🔬 **Defect detection.** Classification, object detection and transformer-based models that find defects in MLCC (multilayer ceramic capacitor) chips.
+- 🔁 **Automated training pipelines.** Class-imbalance checks, GAN-based image generation, automated hyperparameter tuning, training optimization and automated deployment.
+- ⚡ **Fast and lean AI.** Speeding up inference, optimizing LLMs, shrinking deployable AI executables and training models efficiently.
+- 🤖 **Agentic AI.** Building agent systems at work, and using AI coding agents to prototype ideas outside it.
 
-## 🚀 Featured builds
+## 🧪 Side projects
+
+<sub>Prototypes I build outside work with AI coding agents (Claude Code, Gemini): I bring the problem, the domain rules and the testing; the agents do most of the coding.</sub>
 
 <table>
 <tr>
@@ -78,32 +80,6 @@ A voice agent for airport ground crews. It listens to radio clearances in real t
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔒 [StakeLock](https://github.com/psraghothamrao8/stakelock)
-<sub>**RevenueCat Shipaton 2026** · Mobile app</sub>
-
-An anti-doomscroll app with real stakes: pledge a weekly deposit and keep it by staying under your screen-time limits. Includes paywalls, rewarded ads and a Stripe web-to-app funnel.
-
-`React Native` `Expo` `TypeScript` `RevenueCat` `Stripe` `Node.js`
-
-[Code](https://github.com/psraghothamrao8/stakelock)
-
-</td>
-<td width="50%" valign="top">
-
-### 🕸️ [Social Link Analyzer](https://github.com/psraghothamrao8/social-link-analyzer)
-<sub>Trust & safety · Graph analytics</sub>
-
-A local investigation tool for moderators and researchers. It maps how Reddit accounts relate, scores likely bots, fingerprints sock-puppet accounts and flags posts that were pushed by coordinated accounts, on an ontology-typed graph.
-
-`Python` `OWL / RDF` `Graph analysis` `Stylometry`
-
-[Code](https://github.com/psraghothamrao8/social-link-analyzer)
-
-</td>
-</tr>
 </table>
 
 ## 📈 Quant & trading systems
@@ -119,33 +95,43 @@ A local investigation tool for moderators and researchers. It maps how Reddit ac
 
 <sub>Personal research projects. Nothing here is financial advice.</sub>
 
-## 🧰 Apps, tools & learning
+## 🧰 More prototypes & learning
 
 | Project | What it does | Built with |
 |:--|:--|:--|
 | [**chitchattalks**](https://github.com/psraghothamrao8/chitchattalks) | Serverless peer-to-peer chat: join with a room code, share files, keep history in your own browser. [Try it ↗](https://psraghothamrao8.github.io/chitchattalks/) | React · TypeScript · WebRTC |
+| [**stakelock**](https://github.com/psraghothamrao8/stakelock) | Anti-doomscroll app with real stakes: pledge a weekly deposit and keep it by staying under your screen-time limits. RevenueCat Shipaton 2026. | React Native · RevenueCat |
 | [**edupath-crm**](https://github.com/psraghothamrao8/edupath-crm) | A simple CRM for a course-selling business, with an enquiry pipeline, live conversion numbers and a cleaned Excel migration. [Try it ↗](https://psraghothamrao8.github.io/edupath-crm/) | HTML · JavaScript |
 | [**meetinghelper**](https://github.com/psraghothamrao8/meetinghelper) | Offline meeting assistant: records system audio, transcribes on the GPU with Whisper and writes minutes with a local LLM. | Python · faster-whisper · Ollama |
 | [**learn_ai**](https://github.com/psraghothamrao8/learn_ai) | Interactive visual labs for the calculus behind deep learning: derivatives, integrals and backpropagation. [Try it ↗](https://psraghothamrao8.github.io/learn_ai/) | HTML · Canvas |
 | [**docker_learn**](https://github.com/psraghothamrao8/docker_learn) | A Flask app taken through Docker, Jenkins, Kubernetes and GitHub Actions, with a written study guide. | Docker · Kubernetes · Jenkins |
 | [**hmi-ivi-mock-practice**](https://github.com/psraghothamrao8/hmi-ivi-mock-practice) | Practice site for automotive HMI and infotainment testing: lessons, quizzes, a mock car simulator and defect-report drills. [Try it ↗](https://psraghothamrao8.github.io/hmi-ivi-mock-practice/) | HTML · JavaScript |
 
-## 🛠️ Tech I work with
+## 🛠️ What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nodejs,fastapi,django,flask,pytorch,sklearn&perline=10" alt="Python, TypeScript, JavaScript, React, Node.js, FastAPI, Django, Flask, PyTorch, scikit-learn"><br>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,azure,firebase,vite,html,css,git&perline=10" alt="Docker, Kubernetes, Jenkins, GitHub Actions, Azure, Firebase, Vite, HTML, CSS, Git">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,docker,linux,git&perline=6" alt="Python, PyTorch, scikit-learn, Docker, Linux, Git">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Deep_Learning-4f46e5?style=flat-square" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/Computer_Vision-0d9488?style=flat-square" alt="Computer Vision">
+  <img src="https://img.shields.io/badge/Object_Detection-0d9488?style=flat-square" alt="Object Detection">
+  <img src="https://img.shields.io/badge/Image_Classification-0d9488?style=flat-square" alt="Image Classification">
+  <img src="https://img.shields.io/badge/Transformers-4f46e5?style=flat-square" alt="Transformers">
+  <img src="https://img.shields.io/badge/GANs-4f46e5?style=flat-square" alt="GANs">
+  <br>
+  <img src="https://img.shields.io/badge/Hyperparameter_Tuning-7c3aed?style=flat-square" alt="Hyperparameter Tuning">
+  <img src="https://img.shields.io/badge/Inference_Optimization-7c3aed?style=flat-square" alt="Inference Optimization">
+  <img src="https://img.shields.io/badge/LLM_Optimization-7c3aed?style=flat-square" alt="LLM Optimization">
+  <img src="https://img.shields.io/badge/Efficient_Training-7c3aed?style=flat-square" alt="Efficient Training">
+  <img src="https://img.shields.io/badge/Agentic_AI-a855f7?style=flat-square" alt="Agentic AI">
+</p>
+
+<p align="center"><sub>AI coding agents I prototype with</sub><br>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/AssemblyAI-2545D3?style=flat-square" alt="AssemblyAI">
-  <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper">
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Sarvam_AI-F26B1D?style=flat-square" alt="Sarvam AI">
-  <img src="https://img.shields.io/badge/RevenueCat-F25A5A?style=flat-square&logo=revenuecat&logoColor=white" alt="RevenueCat">
-  <img src="https://img.shields.io/badge/Zerodha_Kite-387ED1?style=flat-square&logo=zerodha&logoColor=white" alt="Zerodha Kite">
 </p>
 
 ## 🐍 Contribution activity
