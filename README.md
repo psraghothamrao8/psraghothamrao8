@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Raghotham Rao PS. Senior AI Engineer at Samsung Electro-Mechanics. Deep learning for defect detection." src="assets/banner-light.svg" width="100%">
+    <img alt="Raghotham Rao PS. Senior AI Engineer at Samsung Electro-Mechanics. GANs, LLMs and transformers." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -16,11 +16,13 @@
 
 ## About me
 
-I'm a **Senior AI Engineer at Samsung Electro-Mechanics** in Bengaluru, working on deep learning for manufacturing quality since 2021.
+I'm a **Senior AI Engineer at Samsung Electro-Mechanics** in Bengaluru, working in AI since 2021. My strengths are **generative models, LLMs and transformers**, applied to manufacturing quality.
 
-- 🔬 **Defect detection.** Classification, object detection and transformer-based models that find defects in MLCC (multilayer ceramic capacitor) chips.
+- 🧬 **Generative models.** GANs and other generative models for image generation.
+- 🧠 **LLMs & transformers.** Transformer-based models and LLMs, including optimizing LLMs for production.
+- 🔬 **Defect detection.** Deep learning for finding defects in MLCC (multilayer ceramic capacitor) chips.
 - 🔁 **Automated training pipelines.** Class-imbalance checks, GAN-based image generation, automated hyperparameter tuning, training optimization and automated deployment.
-- ⚡ **Fast and lean AI.** Speeding up inference, optimizing LLMs, shrinking deployable AI executables and training models efficiently.
+- ⚡ **Fast and lean AI.** Faster inference, smaller deployable AI executables and efficient training.
 - 🤖 **Agentic AI.** Building agent systems at work, and using AI coding agents to prototype ideas outside it.
 
 ## 🧪 Side projects
@@ -103,18 +105,18 @@ When a supplier proposes an alternate part, SwapCheck checks it against the boar
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Generative_AI-a855f7?style=flat-square" alt="Generative AI">
+  <img src="https://img.shields.io/badge/GANs-a855f7?style=flat-square" alt="GANs">
+  <img src="https://img.shields.io/badge/LLMs-7c3aed?style=flat-square" alt="LLMs">
+  <img src="https://img.shields.io/badge/Transformers-7c3aed?style=flat-square" alt="Transformers">
+  <img src="https://img.shields.io/badge/Agentic_AI-7c3aed?style=flat-square" alt="Agentic AI">
+  <br>
   <img src="https://img.shields.io/badge/Deep_Learning-4f46e5?style=flat-square" alt="Deep Learning">
   <img src="https://img.shields.io/badge/Computer_Vision-0d9488?style=flat-square" alt="Computer Vision">
-  <img src="https://img.shields.io/badge/Object_Detection-0d9488?style=flat-square" alt="Object Detection">
-  <img src="https://img.shields.io/badge/Image_Classification-0d9488?style=flat-square" alt="Image Classification">
-  <img src="https://img.shields.io/badge/Transformers-4f46e5?style=flat-square" alt="Transformers">
-  <img src="https://img.shields.io/badge/GANs-4f46e5?style=flat-square" alt="GANs">
-  <br>
-  <img src="https://img.shields.io/badge/Hyperparameter_Tuning-7c3aed?style=flat-square" alt="Hyperparameter Tuning">
-  <img src="https://img.shields.io/badge/Inference_Optimization-7c3aed?style=flat-square" alt="Inference Optimization">
-  <img src="https://img.shields.io/badge/LLM_Optimization-7c3aed?style=flat-square" alt="LLM Optimization">
-  <img src="https://img.shields.io/badge/Efficient_Training-7c3aed?style=flat-square" alt="Efficient Training">
-  <img src="https://img.shields.io/badge/Agentic_AI-a855f7?style=flat-square" alt="Agentic AI">
+  <img src="https://img.shields.io/badge/Hyperparameter_Tuning-0d9488?style=flat-square" alt="Hyperparameter Tuning">
+  <img src="https://img.shields.io/badge/LLM_Optimization-0d9488?style=flat-square" alt="LLM Optimization">
+  <img src="https://img.shields.io/badge/Inference_Optimization-0d9488?style=flat-square" alt="Inference Optimization">
+  <img src="https://img.shields.io/badge/Efficient_Training-0d9488?style=flat-square" alt="Efficient Training">
 </p>
 
 <p align="center"><sub>AI coding agents I prototype with</sub><br>
