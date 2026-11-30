@@ -2,11 +2,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="P S Raghotham Rao. Software Engineer, Applied AI, Quant Systems." src="assets/banner-light.svg" width="100%">
+    <img alt="Raghotham Rao PS. Senior AI Engineer at Samsung Electro-Mechanics." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Senior_AI_Engineer-Samsung_Electro--Mechanics-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="Senior AI Engineer at Samsung Electro-Mechanics">
   <a href="mailto:psraghothamrao8@gmail.com"><img src="https://img.shields.io/badge/Email-psraghothamrao8%40gmail.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based_in-India-14b8a6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in India">
   <img src="https://img.shields.io/badge/Open_to-Collaboration-a855f7?style=for-the-badge" alt="Open to collaboration">
@@ -14,7 +15,7 @@
 
 ## About me
 
-I like taking a messy, real-world problem and turning it into a working product, fast, while making sure the part that matters is *provably* right.
+I'm a **Senior AI Engineer at Samsung Electro-Mechanics**. I like taking a messy, real-world problem and turning it into a working product, fast, while making sure the part that matters is *provably* right.
 
 - 🏗️ **Builder.** In 2026 I shipped end-to-end products for healthcare, health insurance, aviation, electronics manufacturing and consumer apps, most of them with a live demo you can try in one click.
 - ⚖️ **Rules before models.** My usual pattern: an LLM reads the messy input and writes the prose, and a deterministic, tested engine makes every decision that touches money, safety or patients.
