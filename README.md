@@ -29,7 +29,7 @@ I'm a **Senior AI Engineer at Samsung Electro-Mechanics** in Bengaluru, working 
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🩺 [RAD-SMART](https://github.com/psraghothamrao8/RAD-SMART)
 <sub>**Health-a-thon 2026** · Cancer track · Lead engineer</sub>
@@ -41,6 +41,8 @@ Scheduling co-pilot for radiotherapy departments. It predicts each session's mac
 [**▶ Live demo**](https://radsmart.braveglacier-5f9807f7.uaenorth.azurecontainerapps.io/try/) · [Website](https://psraghothamrao8.github.io/RAD-SMART/) · [Code](https://github.com/psraghothamrao8/RAD-SMART)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧾 [ClaimAudit](https://github.com/psraghothamrao8/claimaudit)
@@ -53,8 +55,6 @@ Finds what your health insurer and hospital owe you, from a photo of the bill. G
 [**▶ Live demo**](https://psraghothamrao8.github.io/claimaudit/) · [Code](https://github.com/psraghothamrao8/claimaudit)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔌 [SwapCheck](https://github.com/psraghothamrao8/swapcheck)
@@ -65,18 +65,6 @@ When a supplier proposes an alternate part, SwapCheck checks it against the boar
 `JavaScript` `Rule engine` `Monte Carlo`
 
 [**▶ Live demo**](https://psraghothamrao8.github.io/swapcheck/) · [Video](https://youtu.be/HTW6kpOCOTw) · [Code](https://github.com/psraghothamrao8/swapcheck)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛫 [AeroGuard](https://github.com/psraghothamrao8/aeroguard)
-<sub>**AssemblyAI Voice Agent Hackathon** · Aviation safety</sub>
-
-A voice agent for airport ground crews. It listens to radio clearances in real time and intercepts runway incursions before a tug crosses a hold-short line, then writes the FAA Part 139 audit record.
-
-`Python` `FastAPI` `WebSockets` `AssemblyAI` `Docker`
-
-[**▶ Live demo**](https://psraghothamrao8.github.io/aeroguard/) · [Code](https://github.com/psraghothamrao8/aeroguard)
 
 </td>
 </tr>
@@ -100,6 +88,7 @@ A voice agent for airport ground crews. It listens to radio clearances in real t
 | Project | What it does | Built with |
 |:--|:--|:--|
 | [**chitchattalks**](https://github.com/psraghothamrao8/chitchattalks) | Serverless peer-to-peer chat: join with a room code, share files, keep history in your own browser. [Try it ↗](https://psraghothamrao8.github.io/chitchattalks/) | React · TypeScript · WebRTC |
+| [**aeroguard**](https://github.com/psraghothamrao8/aeroguard) | Voice agent for airport ground crews that listens to radio clearances and catches runway incursions in real time. AssemblyAI Voice Agent Hackathon. [Try it ↗](https://psraghothamrao8.github.io/aeroguard/) | Python · AssemblyAI |
 | [**stakelock**](https://github.com/psraghothamrao8/stakelock) | Anti-doomscroll app with real stakes: pledge a weekly deposit and keep it by staying under your screen-time limits. RevenueCat Shipaton 2026. | React Native · RevenueCat |
 | [**edupath-crm**](https://github.com/psraghothamrao8/edupath-crm) | A simple CRM for a course-selling business, with an enquiry pipeline, live conversion numbers and a cleaned Excel migration. [Try it ↗](https://psraghothamrao8.github.io/edupath-crm/) | HTML · JavaScript |
 | [**meetinghelper**](https://github.com/psraghothamrao8/meetinghelper) | Offline meeting assistant: records system audio, transcribes on the GPU with Whisper and writes minutes with a local LLM. | Python · faster-whisper · Ollama |
